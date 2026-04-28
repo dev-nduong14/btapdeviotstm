@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"pc14vsbutton\startup_stm32f103xb.o"
+"pc14vsbutton\main.o"
+"pc14vsbutton\stm32f1xx_it.o"
+"pc14vsbutton\stm32f1xx_hal_msp.o"
+"pc14vsbutton\stm32f1xx_hal_gpio_ex.o"
+"pc14vsbutton\stm32f1xx_hal.o"
+"pc14vsbutton\stm32f1xx_hal_rcc.o"
+"pc14vsbutton\stm32f1xx_hal_rcc_ex.o"
+"pc14vsbutton\stm32f1xx_hal_gpio.o"
+"pc14vsbutton\stm32f1xx_hal_dma.o"
+"pc14vsbutton\stm32f1xx_hal_cortex.o"
+"pc14vsbutton\stm32f1xx_hal_pwr.o"
+"pc14vsbutton\stm32f1xx_hal_flash.o"
+"pc14vsbutton\stm32f1xx_hal_flash_ex.o"
+"pc14vsbutton\stm32f1xx_hal_exti.o"
+"pc14vsbutton\system_stm32f1xx.o"
+"pc14vsbutton\button.o"
+--strict --scatter "pc14vsbutton\pc14vsbutton.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "pc14vsbutton.map" -o pc14vsbutton\pc14vsbutton.axf
