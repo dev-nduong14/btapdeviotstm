@@ -1,0 +1,21 @@
+int cambien = A0; // Khai báo chân cảm biến nối vào chân Analog A0
+int giatri;
+
+void setup()
+{
+  Serial.begin(9600);
+  
+  // Lưu ý: Đối với việc đọc tín hiệu bằng hàm analogRead(), 
+  // bạn không cần (và không bắt buộc) phải khai báo pinMode(cambien, INPUT).
+  // Arduino sẽ tự động hiểu các chân A0-A5 đang làm nhiệm vụ nhận tín hiệu.
+}
+
+void loop()
+{
+  giatri = analogRead(cambien); // Đọc giá trị Analog (sẽ trả về số từ 0 đến 1023)
+
+  Serial.print("Giá trị cảm biến Analog là: ");
+  Serial.println(giatri);
+  
+  delay(200); // Chờ 200 mili-giây để số in ra không bị quá nhanh, lóa mắt
+}
